@@ -1,4 +1,4 @@
-# SteadyWrk — estate overview
+# SteadyWrk — public showcase
 User-agent: *
 Allow: /
 

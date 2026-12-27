@@ -1,0 +1,795 @@
+{
+  "name": "SteadyWrk Public Index",
+  "description": "Curated public-only index of SteadyWrk's public products, public releases and public repositories. Public counts: 19 public repositories, 35 public releases on 7 repositories, 8 GitHub Pages sites, 16 live endpoints.",
+  "url": "https://yousofalali.github.io/steadywrk-fusion/public-index/",
+  "canonicalUrl": "https://yousofalali.github.io/steadywrk-fusion/public-index.json",
+  "generatedAt": "2026-12-27T05:44:00Z",
+  "verifiedAt": "2026-12-27T05:44:00Z",
+  "sources": {
+    "repositories": "https://api.github.com/users/Yousofalali/repos?per_page=100&type=owner",
+    "releases": "https://api.github.com/repos/Yousofalali/qat/releases?per_page=100 (same endpoint pattern for each repository)",
+    "endpoints": "Direct HTTPS GET checks with a browser user agent",
+    "githubAccount": "https://github.com/Yousofalali"
+  },
+  "counts": {
+    "publicRepositories": 19,
+    "publicReleases": 35,
+    "repositoriesWithReleases": 7,
+    "githubPagesSites": 8,
+    "liveEndpoints": 16,
+    "liveEndpointsHttp200": 16
+  },
+  "pages": [
+    {
+      "name": "SteadyWrk showcase",
+      "url": "https://yousofalali.github.io/steadywrk-fusion/"
+    },
+    {
+      "name": "Public index",
+      "url": "https://yousofalali.github.io/steadywrk-fusion/public-index/"
+    },
+    {
+      "name": "Trust",
+      "url": "https://yousofalali.github.io/steadywrk-fusion/trust/"
+    }
+  ],
+  "products": [
+    {
+      "name": "SteadyWrk storefront",
+      "url": "https://steadywrk.app/",
+      "category": "storefront",
+      "status": "live",
+      "summary": "Field visits, hidden-link checks, speech notes and software from Aqaba. English and Arabic."
+    },
+    {
+      "name": "QAT Shield",
+      "url": "https://qat.steadywrk.app/",
+      "category": "product page",
+      "status": "live · research preview",
+      "summary": "QAT product page: send a tool call, read the verdict, verify the receipt. Also carries the 2027 evidence memo, status.json and feed.xml."
+    },
+    {
+      "name": "Spend Firewall",
+      "url": "https://spend.steadywrk.app/",
+      "category": "token-spend firewall",
+      "status": "live demo · nothing for sale yet",
+      "summary": "OpenAI- and Anthropic-compatible proxy demo: tool-output compression, stable prompt prefixes and a kill-switch policy. Fixture: 3,341 → 219 tokens (93.4%). Intended plans: Pro $29/mo, Team $99/mo."
+    },
+    {
+      "name": "Studio by SteadyWrk",
+      "url": "https://studio.steadywrk.app/",
+      "category": "product-photo studio",
+      "status": "demo mode",
+      "summary": "One product photo in, four studio shots out. Three free sets; the fourth request returns HTTP 402. Previews are composed in the browser; paid packs are not on sale yet."
+    },
+    {
+      "name": "Agent Index",
+      "url": "https://agents.steadywrk.app/",
+      "category": "AI agent directory",
+      "status": "live · data snapshot 2026-12-20",
+      "summary": "53 tools, 5 categories, 261 head-to-head comparisons and 374 indexable pages. Every number is sourced; data snapshot 20 December 2026."
+    },
+    {
+      "name": "SteadyWrk Advisory",
+      "url": "https://advisory.steadywrk.app/",
+      "category": "advisory",
+      "status": "live · inquiry only",
+      "summary": "$2,500 Executive AI-Agent Risk Briefing; implementation sprints at $25k and $65k; larger rollouts by proposal. Nothing is charged on the page."
+    },
+    {
+      "name": "Yousof Al-Ali Al-Malkawi",
+      "url": "https://yousof.steadywrk.app/",
+      "category": "founder page",
+      "status": "live",
+      "summary": "Founder page and proof index: a blocked vector run, one-byte tamper detection, and a Spend Firewall before/after of 2,976 → 205 tokens (93.1%)."
+    }
+  ],
+  "endpoints": [
+    {
+      "name": "steadywrk.app",
+      "url": "https://steadywrk.app/",
+      "group": "products",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-27T05:44:00Z"
+    },
+    {
+      "name": "qat.steadywrk.app",
+      "url": "https://qat.steadywrk.app/",
+      "group": "products",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-27T05:44:00Z"
+    },
+    {
+      "name": "spend.steadywrk.app",
+      "url": "https://spend.steadywrk.app/",
+      "group": "products",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-27T05:44:00Z"
+    },
+    {
+      "name": "studio.steadywrk.app",
+      "url": "https://studio.steadywrk.app/",
+      "group": "products",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-27T05:44:00Z"
+    },
+    {
+      "name": "agents.steadywrk.app",
+      "url": "https://agents.steadywrk.app/",
+      "group": "products",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-27T05:44:00Z"
+    },
+    {
+      "name": "advisory.steadywrk.app",
+      "url": "https://advisory.steadywrk.app/",
+      "group": "products",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-27T05:44:00Z"
+    },
+    {
+      "name": "yousof.steadywrk.app",
+      "url": "https://yousof.steadywrk.app/",
+      "group": "products",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-27T05:44:00Z"
+    },
+    {
+      "name": "QAT documentation",
+      "url": "https://yousofalali.github.io/qat/",
+      "group": "github-pages",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-27T05:44:00Z"
+    },
+    {
+      "name": "Guarana",
+      "url": "https://yousofalali.github.io/guarana/",
+      "group": "github-pages",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-27T05:44:00Z"
+    },
+    {
+      "name": "Proteus",
+      "url": "https://yousofalali.github.io/proteus/",
+      "group": "github-pages",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-27T05:44:00Z"
+    },
+    {
+      "name": "Store Guard",
+      "url": "https://yousofalali.github.io/store-guard/",
+      "group": "github-pages",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-27T05:44:00Z"
+    },
+    {
+      "name": "Jordan AI-noise",
+      "url": "https://yousofalali.github.io/jordan-ai-noise/",
+      "group": "github-pages",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-27T05:44:00Z"
+    },
+    {
+      "name": "Jordan at Night",
+      "url": "https://yousofalali.github.io/jordan-at-night/",
+      "group": "github-pages",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-27T05:44:00Z"
+    },
+    {
+      "name": "Yansooni",
+      "url": "https://yousofalali.github.io/yansooni-demo/",
+      "group": "github-pages",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-27T05:44:00Z"
+    },
+    {
+      "name": "SteadyWrk showcase",
+      "url": "https://yousofalali.github.io/steadywrk-fusion/",
+      "group": "github-pages",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-27T05:44:00Z"
+    },
+    {
+      "name": "LARPER 67 testnet gateway",
+      "url": "https://larper67-gateway.v-f91.workers.dev/",
+      "group": "testnet",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-27T05:44:00Z"
+    }
+  ],
+  "releases": [
+    {
+      "repository": "Yousofalali/qat",
+      "url": "https://github.com/Yousofalali/qat",
+      "releaseCount": 11,
+      "latest": "v2.6.0",
+      "latestKind": "stable",
+      "latestUrl": "https://github.com/Yousofalali/qat/releases/tag/v2.6.0",
+      "license": "Apache-2.0",
+      "releases": [
+        {
+          "tag": "v2.6.0",
+          "url": "https://github.com/Yousofalali/qat/releases/tag/v2.6.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-27T05:18:16Z",
+          "assets": 11
+        },
+        {
+          "tag": "v2.5.1",
+          "url": "https://github.com/Yousofalali/qat/releases/tag/v2.5.1",
+          "prerelease": false,
+          "publishedAt": "2026-12-27T02:41:08Z",
+          "assets": 11
+        },
+        {
+          "tag": "v2.5.0",
+          "url": "https://github.com/Yousofalali/qat/releases/tag/v2.5.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-25T20:58:27Z",
+          "assets": 11
+        },
+        {
+          "tag": "v2.4.0",
+          "url": "https://github.com/Yousofalali/qat/releases/tag/v2.4.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-20T20:45:25Z",
+          "assets": 7
+        },
+        {
+          "tag": "v2.3.0",
+          "url": "https://github.com/Yousofalali/qat/releases/tag/v2.3.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-20T19:57:51Z",
+          "assets": 7
+        },
+        {
+          "tag": "v2.2.0",
+          "url": "https://github.com/Yousofalali/qat/releases/tag/v2.2.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-20T19:18:39Z",
+          "assets": 7
+        },
+        {
+          "tag": "v2.1.0",
+          "url": "https://github.com/Yousofalali/qat/releases/tag/v2.1.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-20T18:48:19Z",
+          "assets": 7
+        },
+        {
+          "tag": "v2.0.0",
+          "url": "https://github.com/Yousofalali/qat/releases/tag/v2.0.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-20T18:16:21Z",
+          "assets": 7
+        },
+        {
+          "tag": "v1.2.0",
+          "url": "https://github.com/Yousofalali/qat/releases/tag/v1.2.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-20T17:37:42Z",
+          "assets": 7
+        },
+        {
+          "tag": "v1.1.0",
+          "url": "https://github.com/Yousofalali/qat/releases/tag/v1.1.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-20T16:43:22Z",
+          "assets": 7
+        },
+        {
+          "tag": "v1.0.0",
+          "url": "https://github.com/Yousofalali/qat/releases/tag/v1.0.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-20T15:20:21Z",
+          "assets": 5
+        }
+      ]
+    },
+    {
+      "repository": "Yousofalali/larper-67",
+      "url": "https://github.com/Yousofalali/larper-67",
+      "releaseCount": 1,
+      "latest": "v0.1.0-testnet",
+      "latestKind": "prerelease",
+      "latestUrl": "https://github.com/Yousofalali/larper-67/releases/tag/v0.1.0-testnet",
+      "license": "MIT",
+      "releases": [
+        {
+          "tag": "v0.1.0-testnet",
+          "url": "https://github.com/Yousofalali/larper-67/releases/tag/v0.1.0-testnet",
+          "prerelease": true,
+          "publishedAt": "2026-12-27T05:16:10Z",
+          "assets": 4
+        }
+      ]
+    },
+    {
+      "repository": "Yousofalali/store-guard",
+      "url": "https://github.com/Yousofalali/store-guard",
+      "releaseCount": 1,
+      "latest": "v0.3.0",
+      "latestKind": "stable",
+      "latestUrl": "https://github.com/Yousofalali/store-guard/releases/tag/v0.3.0",
+      "license": "MIT",
+      "releases": [
+        {
+          "tag": "v0.3.0",
+          "url": "https://github.com/Yousofalali/store-guard/releases/tag/v0.3.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-27T05:12:56Z",
+          "assets": 6
+        }
+      ]
+    },
+    {
+      "repository": "Yousofalali/gzal-godlike",
+      "url": "https://github.com/Yousofalali/gzal-godlike",
+      "releaseCount": 1,
+      "latest": "godlike-p0",
+      "latestKind": "stable",
+      "latestUrl": "https://github.com/Yousofalali/gzal-godlike/releases/tag/godlike-p0",
+      "license": null,
+      "releases": [
+        {
+          "tag": "godlike-p0",
+          "url": "https://github.com/Yousofalali/gzal-godlike/releases/tag/godlike-p0",
+          "prerelease": false,
+          "publishedAt": "2026-12-27T04:01:35Z",
+          "assets": 1
+        }
+      ]
+    },
+    {
+      "repository": "Yousofalali/yansooni-demo",
+      "url": "https://github.com/Yousofalali/yansooni-demo",
+      "releaseCount": 1,
+      "latest": "v0.1.0-demo",
+      "latestKind": "stable",
+      "latestUrl": "https://github.com/Yousofalali/yansooni-demo/releases/tag/v0.1.0-demo",
+      "license": null,
+      "releases": [
+        {
+          "tag": "v0.1.0-demo",
+          "url": "https://github.com/Yousofalali/yansooni-demo/releases/tag/v0.1.0-demo",
+          "prerelease": false,
+          "publishedAt": "2026-12-27T03:38:59Z",
+          "assets": 2
+        }
+      ]
+    },
+    {
+      "repository": "Yousofalali/guarana",
+      "url": "https://github.com/Yousofalali/guarana",
+      "releaseCount": 14,
+      "latest": "v20.7.2",
+      "latestKind": "stable",
+      "latestUrl": "https://github.com/Yousofalali/guarana/releases/tag/v20.7.2",
+      "license": "GPL-3.0",
+      "releases": [
+        {
+          "tag": "nightly",
+          "url": "https://github.com/Yousofalali/guarana/releases/tag/nightly",
+          "prerelease": true,
+          "publishedAt": "2026-11-22T04:37:24Z",
+          "assets": 19
+        },
+        {
+          "tag": "v20.7.2",
+          "url": "https://github.com/Yousofalali/guarana/releases/tag/v20.7.2",
+          "prerelease": false,
+          "publishedAt": "2026-11-21T23:32:08Z",
+          "assets": 17
+        },
+        {
+          "tag": "v20.7.1",
+          "url": "https://github.com/Yousofalali/guarana/releases/tag/v20.7.1",
+          "prerelease": false,
+          "publishedAt": "2026-11-21T17:51:05Z",
+          "assets": 19
+        },
+        {
+          "tag": "v20.7.0",
+          "url": "https://github.com/Yousofalali/guarana/releases/tag/v20.7.0",
+          "prerelease": false,
+          "publishedAt": "2026-11-20T19:34:14Z",
+          "assets": 15
+        },
+        {
+          "tag": "v20.6.0",
+          "url": "https://github.com/Yousofalali/guarana/releases/tag/v20.6.0",
+          "prerelease": false,
+          "publishedAt": "2026-11-18T21:53:36Z",
+          "assets": 17
+        },
+        {
+          "tag": "v20.5.1",
+          "url": "https://github.com/Yousofalali/guarana/releases/tag/v20.5.1",
+          "prerelease": false,
+          "publishedAt": "2026-11-16T20:24:06Z",
+          "assets": 17
+        },
+        {
+          "tag": "v20.5.0",
+          "url": "https://github.com/Yousofalali/guarana/releases/tag/v20.5.0",
+          "prerelease": false,
+          "publishedAt": "2026-11-16T19:37:21Z",
+          "assets": 17
+        },
+        {
+          "tag": "v20.5.0-rc1",
+          "url": "https://github.com/Yousofalali/guarana/releases/tag/v20.5.0-rc1",
+          "prerelease": true,
+          "publishedAt": "2026-11-16T15:20:42Z",
+          "assets": 16
+        },
+        {
+          "tag": "v20.4.0",
+          "url": "https://github.com/Yousofalali/guarana/releases/tag/v20.4.0",
+          "prerelease": false,
+          "publishedAt": "2026-11-16T08:41:37Z",
+          "assets": 16
+        },
+        {
+          "tag": "v20.4.0-rc1",
+          "url": "https://github.com/Yousofalali/guarana/releases/tag/v20.4.0-rc1",
+          "prerelease": true,
+          "publishedAt": "2026-11-16T02:34:21Z",
+          "assets": 16
+        },
+        {
+          "tag": "v20.3.0",
+          "url": "https://github.com/Yousofalali/guarana/releases/tag/v20.3.0",
+          "prerelease": false,
+          "publishedAt": "2026-11-14T03:18:55Z",
+          "assets": 13
+        },
+        {
+          "tag": "v20.2.0",
+          "url": "https://github.com/Yousofalali/guarana/releases/tag/v20.2.0",
+          "prerelease": false,
+          "publishedAt": "2026-11-13T18:12:48Z",
+          "assets": 16
+        },
+        {
+          "tag": "v20.1.0",
+          "url": "https://github.com/Yousofalali/guarana/releases/tag/v20.1.0",
+          "prerelease": false,
+          "publishedAt": "2026-11-13T14:41:26Z",
+          "assets": 16
+        },
+        {
+          "tag": "v20.0.2",
+          "url": "https://github.com/Yousofalali/guarana/releases/tag/v20.0.2",
+          "prerelease": false,
+          "publishedAt": "2026-11-13T10:40:23Z",
+          "assets": 13
+        }
+      ]
+    },
+    {
+      "repository": "Yousofalali/proteus",
+      "url": "https://github.com/Yousofalali/proteus",
+      "releaseCount": 6,
+      "latest": "v0.5.5",
+      "latestKind": "stable",
+      "latestUrl": "https://github.com/Yousofalali/proteus/releases/tag/v0.5.5",
+      "license": "MIT",
+      "releases": [
+        {
+          "tag": "v0.5.5",
+          "url": "https://github.com/Yousofalali/proteus/releases/tag/v0.5.5",
+          "prerelease": false,
+          "publishedAt": "2026-11-16T17:40:13Z",
+          "assets": 4
+        },
+        {
+          "tag": "v0.5.4",
+          "url": "https://github.com/Yousofalali/proteus/releases/tag/v0.5.4",
+          "prerelease": false,
+          "publishedAt": "2026-11-16T15:47:26Z",
+          "assets": 4
+        },
+        {
+          "tag": "v0.5.3",
+          "url": "https://github.com/Yousofalali/proteus/releases/tag/v0.5.3",
+          "prerelease": false,
+          "publishedAt": "2026-11-16T12:33:43Z",
+          "assets": 4
+        },
+        {
+          "tag": "v0.5.2",
+          "url": "https://github.com/Yousofalali/proteus/releases/tag/v0.5.2",
+          "prerelease": false,
+          "publishedAt": "2026-11-16T12:09:51Z",
+          "assets": 3
+        },
+        {
+          "tag": "v0.5.1",
+          "url": "https://github.com/Yousofalali/proteus/releases/tag/v0.5.1",
+          "prerelease": false,
+          "publishedAt": "2026-11-16T12:04:10Z",
+          "assets": 3
+        },
+        {
+          "tag": "v0.5.0",
+          "url": "https://github.com/Yousofalali/proteus/releases/tag/v0.5.0",
+          "prerelease": false,
+          "publishedAt": "2026-11-16T12:02:57Z",
+          "assets": 3
+        }
+      ]
+    }
+  ],
+  "repositories": [
+    {
+      "name": "guarana",
+      "fullName": "Yousofalali/guarana",
+      "url": "https://github.com/Yousofalali/guarana",
+      "description": "An open-source Switch 2 emulator for Intel Arc iGPUs and handhelds. Latest stable v20.7.2; nightly is a prerelease.",
+      "fork": false,
+      "language": "C++",
+      "license": "GPL-3.0",
+      "stars": 8,
+      "releases": 14,
+      "hasGitHubPages": true,
+      "homepage": "https://yousofalali.github.io/guarana/"
+    },
+    {
+      "name": "qat",
+      "fullName": "Yousofalali/qat",
+      "url": "https://github.com/Yousofalali/qat",
+      "description": "QAT (قَطّ) — the open Agent Flight Recorder. Bound the agent. Record the evidence. Prove what it did. Research preview, not audited.",
+      "fork": false,
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "stars": 1,
+      "releases": 11,
+      "hasGitHubPages": true,
+      "homepage": "https://qat.steadywrk.app"
+    },
+    {
+      "name": "proteus",
+      "fullName": "Yousofalali/proteus",
+      "url": "https://github.com/Yousofalali/proteus",
+      "description": "A GPU terminal for Windows that journals every session, sees every process, undoes shell commands and serves agents over MCP. Early; v0.5.5, MIT.",
+      "fork": false,
+      "language": "Rust",
+      "license": "MIT",
+      "stars": 0,
+      "releases": 6,
+      "hasGitHubPages": true,
+      "homepage": "https://yousofalali.github.io/proteus/"
+    },
+    {
+      "name": "gzal-godlike",
+      "fullName": "Yousofalali/gzal-godlike",
+      "url": "https://github.com/Yousofalali/gzal-godlike",
+      "description": "GODLIKE P0 — worktree lanes, typed loop contracts and Claude Code stop/pre-tool hooks for agent CLIs. 50 P0 + 24 hook tests; merges stay manual.",
+      "fork": false,
+      "language": "TypeScript",
+      "license": null,
+      "stars": 0,
+      "releases": 1,
+      "hasGitHubPages": false,
+      "homepage": "https://yousofalali.github.io/steadywrk-fusion/"
+    },
+    {
+      "name": "larper-67",
+      "fullName": "Yousofalali/larper-67",
+      "url": "https://github.com/Yousofalali/larper-67",
+      "description": "Experimental agent-economy settlement testbed on Base Sepolia: x402 v2 paid ping, ERC-8004 identity and reputation, spend policies, a SIWE console and a kill switch. No real funds, no token.",
+      "fork": false,
+      "language": "TypeScript",
+      "license": "MIT",
+      "stars": 0,
+      "releases": 1,
+      "hasGitHubPages": false,
+      "homepage": "https://larper67-gateway.v-f91.workers.dev/"
+    },
+    {
+      "name": "store-guard",
+      "fullName": "Yousofalali/store-guard",
+      "url": "https://github.com/Yousofalali/store-guard",
+      "description": "AI-readiness audit engine for Arabic e-commerce stores (Salla and Zid first): 10 categories, 68 checks, a bilingual RTL report and a SHA-256 receipt. v0.3.0, MIT.",
+      "fork": false,
+      "language": "Python",
+      "license": "MIT",
+      "stars": 0,
+      "releases": 1,
+      "hasGitHubPages": true,
+      "homepage": "https://yousofalali.github.io/store-guard/"
+    },
+    {
+      "name": "yansooni-demo",
+      "fullName": "Yousofalali/yansooni-demo",
+      "url": "https://github.com/Yousofalali/yansooni-demo",
+      "description": "Yansooni — a playable Windows x64 demo of the Tabarbour street-cat game. Build artifacts only; no source published.",
+      "fork": false,
+      "language": "HTML",
+      "license": null,
+      "stars": 0,
+      "releases": 1,
+      "hasGitHubPages": true,
+      "homepage": "https://yousofalali.github.io/yansooni-demo/"
+    },
+    {
+      "name": "jordan-ai-noise",
+      "fullName": "Yousofalali/jordan-ai-noise",
+      "url": "https://github.com/Yousofalali/jordan-ai-noise",
+      "description": "Jordan AI-noise: 1,222 bilingual business pages, an AI-answer audit across 22 countries, 13,831 transcripts and a bilingual buyer brief.",
+      "fork": false,
+      "language": "HTML",
+      "license": "NOASSERTION",
+      "stars": 0,
+      "releases": 0,
+      "hasGitHubPages": true,
+      "homepage": "https://yousofalali.github.io/jordan-ai-noise/"
+    },
+    {
+      "name": "jordan-at-night",
+      "fullName": "Yousofalali/jordan-at-night",
+      "url": "https://github.com/Yousofalali/jordan-at-night",
+      "description": "Jordan at Night: 78 films from above, playable previews, a 34.6-second trailer, posters and a sponsor one-pager. No sponsor or buyer is claimed.",
+      "fork": false,
+      "language": "HTML",
+      "license": "NOASSERTION",
+      "stars": 0,
+      "releases": 0,
+      "hasGitHubPages": true,
+      "homepage": "https://yousofalali.github.io/jordan-at-night/"
+    },
+    {
+      "name": "scoop-bucket",
+      "fullName": "Yousofalali/scoop-bucket",
+      "url": "https://github.com/Yousofalali/scoop-bucket",
+      "description": "Scoop bucket for Guarana, the Switch 2 emulator for integrated GPUs.",
+      "fork": false,
+      "language": null,
+      "license": null,
+      "stars": 0,
+      "releases": 0,
+      "hasGitHubPages": false,
+      "homepage": "https://yousofalali.github.io/guarana/"
+    },
+    {
+      "name": "steadywrk-fusion",
+      "fullName": "Yousofalali/steadywrk-fusion",
+      "url": "https://github.com/Yousofalali/steadywrk-fusion",
+      "description": "This showcase: public work, tools and assets, the public index and the trust page. Plain HTML, self-hosted fonts, no trackers.",
+      "fork": false,
+      "language": "HTML",
+      "license": null,
+      "stars": 0,
+      "releases": 0,
+      "hasGitHubPages": true,
+      "homepage": "https://steadywrk.app"
+    },
+    {
+      "name": "Yousofalali",
+      "fullName": "Yousofalali/Yousofalali",
+      "url": "https://github.com/Yousofalali/Yousofalali",
+      "description": "Profile repository for Yousof Al-Ali Al-Malkawi, co-founder and Chief Agentic Systems Architect at SteadyWrk, Aqaba, Jordan.",
+      "fork": false,
+      "language": null,
+      "license": null,
+      "stars": 0,
+      "releases": 0,
+      "hasGitHubPages": false,
+      "homepage": "https://yousof.steadywrk.app/"
+    },
+    {
+      "name": "awesome-ai-governance",
+      "fullName": "Yousofalali/awesome-ai-governance",
+      "url": "https://github.com/Yousofalali/awesome-ai-governance",
+      "description": "Fork of a curated list of tools, frameworks and resources for AI agent governance, safety and compliance.",
+      "fork": true,
+      "language": null,
+      "license": "CC0-1.0",
+      "stars": 0,
+      "releases": 0,
+      "hasGitHubPages": false,
+      "homepage": null
+    },
+    {
+      "name": "awesome-ai-security",
+      "fullName": "Yousofalali/awesome-ai-security",
+      "url": "https://github.com/Yousofalali/awesome-ai-security",
+      "description": "Fork of a curated list of AI-security resources.",
+      "fork": true,
+      "language": null,
+      "license": "MIT",
+      "stars": 0,
+      "releases": 0,
+      "hasGitHubPages": false,
+      "homepage": null
+    },
+    {
+      "name": "awesome-ai-security-tools",
+      "fullName": "Yousofalali/awesome-ai-security-tools",
+      "url": "https://github.com/Yousofalali/awesome-ai-security-tools",
+      "description": "Fork of a curated list of public-source, research and AI-security tools.",
+      "fork": true,
+      "language": null,
+      "license": "NOASSERTION",
+      "stars": 0,
+      "releases": 0,
+      "hasGitHubPages": false,
+      "homepage": null
+    },
+    {
+      "name": "awesome-mcp-servers",
+      "fullName": "Yousofalali/awesome-mcp-servers",
+      "url": "https://github.com/Yousofalali/awesome-mcp-servers",
+      "description": "Fork of a community list of MCP servers.",
+      "fork": true,
+      "language": null,
+      "license": "MIT",
+      "stars": 0,
+      "releases": 0,
+      "hasGitHubPages": false,
+      "homepage": "https://glama.ai/mcp/servers"
+    },
+    {
+      "name": "Lichii",
+      "fullName": "Yousofalali/Lichii",
+      "url": "https://github.com/Yousofalali/Lichii",
+      "description": "Fork of a very experimental Nintendo Switch 2 emulator.",
+      "fork": true,
+      "language": null,
+      "license": "GPL-3.0",
+      "stars": 0,
+      "releases": 0,
+      "hasGitHubPages": false,
+      "homepage": null
+    },
+    {
+      "name": "wichforks",
+      "fullName": "Yousofalali/wichforks",
+      "url": "https://github.com/Yousofalali/wichforks",
+      "description": "Fork of a use-case guide to Switch 2 emulator forks.",
+      "fork": true,
+      "language": null,
+      "license": "MIT",
+      "stars": 0,
+      "releases": 0,
+      "hasGitHubPages": false,
+      "homepage": null
+    },
+    {
+      "name": "winget-pkgs",
+      "fullName": "Yousofalali/winget-pkgs",
+      "url": "https://github.com/Yousofalali/winget-pkgs",
+      "description": "Fork of the Microsoft community Windows Package Manager manifest repository.",
+      "fork": true,
+      "language": null,
+      "license": "MIT",
+      "stars": 0,
+      "releases": 0,
+      "hasGitHubPages": false,
+      "homepage": null
+    }
+  ],
+  "policy": {
+    "publicOnly": true,
+    "excluded": [
+      "private repositories",
+      "customer data",
+      "recordings",
+      "credentials",
+      "operational details"
+    ],
+    "tracking": false,
+    "cookies": false,
+    "thirdPartyScripts": false,
+    "selfHostedFonts": true
+  },
+  "statusMeaning": "HTTP 200 at check time means the URL answered; it does not mean every feature is production-ready. Demo, testnet and snapshot labels are part of the record.",
+  "security": {
+    "trustPage": "https://yousofalali.github.io/steadywrk-fusion/trust/",
+    "securityTxt": "https://yousofalali.github.io/steadywrk-fusion/.well-known/security.txt",
+    "contact": "mailto:hello@steadywrk.app"
+  },
+  "replaces": "an earlier machine-readable inventory, now retired and not reproduced"
+}

@@ -1,29 +1,96 @@
-# SteadyWrk — public work, tools and assets
+# SteadyWrk
 
-SteadyWrk is a field-work and software studio in Aqaba and Amman, Jordan.
-Work you can see before you pay: field visits (40 JOD), shop-page checks (free diagnosis, 40 JOD repair) and consented Jordanian Arabic speech (5 JOD per person-hour).
+Proof-first studio in Aqaba & Amman, Jordan. We build open, local-first tools that check what AI agents actually do — and we do the local work in Jordan they can't: field visits that end in a finished page, shop audits that show owners what AI gets wrong, and consented Jordanian Arabic speech.
 
-## Services
-- [Field visit with proof](https://steadywrk.app/visit): 40 JOD per visit; finished page before payment.
-- [Shop Guard — hidden links](https://steadywrk.app/sweep): free diagnosis, 40 JOD repair.
-- [Contact / Jordanian Arabic speech pilot](https://steadywrk.app/contact).
+Work you can see before you pay.
+Last verified: 2026-12-27 05:44 UTC.
+Canonical showcase: https://yousofalali.github.io/steadywrk-fusion/
+Public index: https://yousofalali.github.io/steadywrk-fusion/public-index/
+Trust page: https://yousofalali.github.io/steadywrk-fusion/trust/
+Machine-readable index: https://yousofalali.github.io/steadywrk-fusion/public-index.json
+
+## Verified public snapshot
+
+- 19 public repositories on GitHub: https://github.com/Yousofalali
+- 35 public releases across 7 repositories
+- 8 GitHub Pages sites
+- 16 live endpoints, 16/16 returned HTTP 200 on 27 Dec 2026 at 05:44 UTC
+- 0 trackers, cookies or third-party scripts on this site; fonts are self-hosted
+- Public-only counts. An earlier machine-readable inventory was retired and is not reproduced; public-index.json replaces it.
+
+## Services (Aqaba & Amman, Jordan)
+
+- [Field visit with proof](https://steadywrk.app/visit) — 40 JOD per visit, paid before we go. Someone from the team visits a shop, flat or plot, takes photos and measurements, and puts the notes on your phone the same day. In Aqaba; for another town we tell you who goes before you pay.
+- [Shop Guard hidden-link check](https://steadywrk.app/sweep) — free diagnosis; optional 40 JOD repair if you choose it. We show the owner exactly where hidden links sit: line number, word to search, how to see it. We never tell an owner "you were hacked".
+- [Jordanian Arabic speech pilot](https://steadywrk.app/contact) — planned for January 2027. 5 JOD per person-hour, paid the same day; cap of 50 JOD per person for the first sample; first target is a signed five-hour sample with ten people. Nothing has been recorded yet.
+- [Software from Aqaba](https://steadywrk.app/contact) — you see the working thing before you pay.
+- Contact: hello@steadywrk.app · https://steadywrk.app/contact
+
+## Open tools and releases
+
+- [QAT — Agent Flight Recorder](https://github.com/Yousofalali/qat/releases/tag/v2.6.0) — v2.6.0, 11 assets, 9/9 SHA-256 matched, tag 0839ff8, published 27 Dec 2026 at 05:18:16 UTC, Apache-2.0, Rust. A gate before MCP tool calls and a signed ledger; Aegis proof-of-effect transactions, Probe, Oracle, Browser Lens and the evidence engine. Research preview, not audited. Aegis observes file contents only; the gate covers routed MCP tool calls. Documented wrap paths include Claude Code, Cursor, VS Code, Copilot and Gemini CLI.
+  - Product page: https://qat.steadywrk.app/
+  - 2027 evidence memo: https://qat.steadywrk.app/nextgen.html
+  - Status feed: https://qat.steadywrk.app/status.json
+  - Atom feed: https://qat.steadywrk.app/feed.xml
+  - Browser proof verifier: https://yousofalali.github.io/qat/verify.html
+  - Source and limits: https://github.com/Yousofalali/qat
+- [Store Guard](https://yousofalali.github.io/store-guard/) — Arabic-first AI-readiness audits for Salla and Zid stores: 10 weighted categories, 68 checks, a 0–100 grade and a bilingual RTL report with a SHA-256 receipt. 68/68 tests; v0.3.0, MIT. Demo reports: [bad store 15/100 (D)](https://yousofalali.github.io/store-guard/demo/badstore-report.html) and [good store 100/100 (A)](https://yousofalali.github.io/store-guard/demo/goodstore-report.html).
+- [LARPER 67](https://larper67-gateway.v-f91.workers.dev/) — agent-to-agent x402 / ERC-8004 console on Base Sepolia testnet only. 42/42 tests; prerelease v0.1.0-testnet, MIT. No real funds, no keys, no token sale, no investment claims; no settled receipts yet.
+- [GZAL — GODLIKE](https://github.com/Yousofalali/gzal-godlike/releases/tag/godlike-p0) — worktree lanes, typed loop contracts and Claude Code stop/pre-tool hooks for agent CLIs. Public release godlike-p0; 50 P0 + 24 hook tests; merges stay manual, lanes capped at eight. No root licence file yet.
+- [Guarana](https://yousofalali.github.io/guarana/) — open-source Switch 2 emulator for Intel Arc iGPUs and handhelds. Latest stable v20.7.2, 8 stars, GPL-3.0; nightly is a prerelease. 14 releases.
+- [Proteus](https://yousofalali.github.io/proteus/) — a GPU terminal for Windows that journals every session and serves agents over MCP. Early; v0.5.5, MIT. 6 releases.
+- [Yansooni demo](https://yousofalali.github.io/yansooni-demo/) — a street cat in Tabarbour, Amman. Windows x64 playable demo v0.1.0-demo; build artifacts only. 1 release.
 
 ## Live products
-- [Spend Firewall](https://spend.steadywrk.app) — OpenAI/Anthropic-compatible proxy with tool-output compression and a policy kill-switch. $29/mo Pro, $99/mo Team.
-- [Studio by SteadyWrk](https://studio.steadywrk.app) — product photo in, studio shots out (demo mode).
-- [Agent Index](https://agents.steadywrk.app) — index of AI agents, local inference and agent security: 53 tools, 374 pages.
-- [SteadyWrk Advisory](https://advisory.steadywrk.app) — $2,500 executive AI-agent risk briefing; $25k / $65k / $150k implementation sprints.
-- [QAT Shield](https://qat.steadywrk.app) — QAT product page: send a tool call, read the verdict, verify the receipt.
-- [Yousof Almalkawi](https://yousof.steadywrk.app) — founder page.
 
-## Open tools and public assets
-- [QAT — Agent Flight Recorder](https://github.com/Yousofalali/qat/releases/tag/v2.6.0): v2.6.0, 11 assets, 9/9 SHA-256 matched. Signed scope, tamper-evident ledger, offline `.qat-proof` verification.
-- [Store Guard](https://yousofalali.github.io/store-guard/): Arabic-first AI-readiness audit engine for Salla/Zid stores; MIT v0.3.0; 68/68 tests.
-- [LARPER 67](https://larper67-gateway.v-f91.workers.dev/): x402 / ERC-8004 console on Base Sepolia testnet only; MIT prerelease v0.1.0-testnet; no real funds, no keys.
-- [GZAL — GODLIKE](https://github.com/Yousofalali/gzal-godlike/releases/tag/godlike-p0): parallel worktree dispatch, typed loop output, hooks; release godlike-p0.
-- [Jordan AI-noise showcase](https://yousofalali.github.io/jordan-ai-noise/): 1,222 pages, 17,647 answers / 22 countries, 13,831 transcripts, 13,652 scored; 23.3% Jordan noise; bilingual buyer brief.
-- [Jordan at Night](https://yousofalali.github.io/jordan-at-night/): 78 playable film previews, 34.6 s trailer, sponsor one-pager.
-- [Yansooni demo](https://yousofalali.github.io/yansooni-demo/): Windows x64 playable demo v0.1.0-demo.
+- [SteadyWrk storefront](https://steadywrk.app/) — field visits, hidden-link checks, speech notes and software from Aqaba. English and Arabic.
+- [QAT Shield](https://qat.steadywrk.app/) — send a tool call, read the verdict, verify the receipt.
+- [Spend Firewall](https://spend.steadywrk.app/) — OpenAI- and Anthropic-compatible token-spend proxy demo. Fixture: 3,341 → 219 tokens (93.4%) on a noisy build log; a dangerous tool call blocked with a hash-chained receipt. Public demo is free; nothing is for sale yet. Listed plans: Pro $29/mo, Team $99/mo. Fixture numbers, not customer results.
+- [Studio by SteadyWrk](https://studio.steadywrk.app/) — one product photo in, four studio shots out. Three free sets; the fourth request returns HTTP 402. Demo mode; previews are composed in the browser, paid packs are not on sale yet.
+- [Agent Index](https://agents.steadywrk.app/) — 53 tools, 5 categories, 261 head-to-head comparisons, 374 indexable pages. Data snapshot 20 December 2026.
+- [SteadyWrk Advisory](https://advisory.steadywrk.app/) — $2,500 Executive AI-Agent Risk Briefing; implementation sprints at $25k and $65k; larger rollouts by proposal. Scope, duration and results are agreed in writing before any payment; nothing is charged on the page.
+- [Yousof Al-Ali Al-Malkawi](https://yousof.steadywrk.app/) — founder page and proof index: a blocked vector run, one-byte tamper detection, Spend Firewall 2,976 → 205 tokens (93.1%).
+
+## Public data, film and game
+
+- [Jordan AI-noise](https://yousofalali.github.io/jordan-ai-noise/) — 1,222 Jordanian business pages, 17,647 answers collected across 22 countries, 13,831 transcripts, 23.3% noise in Jordan. Snapshot 27 Dec 2026; bilingual buyer brief.
+- [Jordan at Night](https://yousofalali.github.io/jordan-at-night/) — 78 films from above, all playable as previews, a 34.6-second trailer, posters and a sponsor one-pager. No sponsor or buyer is claimed.
+- [Yansooni](https://yousofalali.github.io/yansooni-demo/) — Windows x64 playable demo v0.1.0-demo.
+
+## Evidence — the numbers, including the zeros
+
+- QAT 2.6.0: 11 assets; 9/9 SHA-256 matched against CHECKSUMS.txt and SHA256SUMS.txt; tag 0839ff8; published 27 Dec 2026, 05:18:16 UTC.
+- Store Guard: 68/68 tests; v0.3.0, MIT; demo reports 15/100 (D), 100/100 (A).
+- LARPER 67: 42/42 tests; Base Sepolia testnet only.
+- GZAL: 50 P0 + 24 hook tests; release godlike-p0.
+- Jordan AI-noise: 1,222 pages / 17,647 answers / 22 countries / 13,831 transcripts / 23.3% noise in Jordan.
+- Jordan at Night: 78 films / 34.6 s trailer.
+- Spend Firewall: 93.4% token cut on the live simulator fixture (3,341 → 219); 93.1% on the founder page (2,976 → 205). Both are fixture measurements.
+- Agent Index: 53 tools / 5 categories / 261 comparisons / 374 pages; snapshot 20 Dec 2026.
+- 0 trackers, cookies or third-party scripts on this site.
+- Public index: https://yousofalali.github.io/steadywrk-fusion/public-index/ (19 repositories, 35 releases on 7 repos, 8 Pages, 16 endpoints).
+
+## Trust and limits — read before quoting
+
+- QAT 2.6.0 is a research preview, not audited. Aegis observes file contents only (not network calls, processes, messages, payments or screens); no persistent Aegis ledger, witness or external anchor yet.
+- Not held yet: SOC 2, ISO 27001, ISO 42001, an independent audit, insurance, enterprise customers, an SLA, 24/7 support, a dedicated security operations team, a paid bug-bounty programme.
+- No partnership with, endorsement by, or certification from Anthropic or any model vendor. QAT is independent and not an Anthropic product. Claude Code is named only to describe documented wrap paths and a safety model we respect.
+- No online checkout is live; nothing on the site charges you. No customer results are claimed: Spend Firewall's numbers are fixtures.
+- No signed speech dataset yet (planned January 2027); no sponsor or buyer for the films.
+- Not done yet: first paid field visit or shop repair; first signed Arabic speech sample; first buyer for the Jordan dataset or film catalogue; first independent audit of QAT; first enterprise customer.
+- Full trust page: https://yousofalali.github.io/steadywrk-fusion/trust/
+- Security contact: hello@steadywrk.app · https://yousofalali.github.io/steadywrk-fusion/.well-known/security.txt
+
+## Public index files
+
+- [Public index (HTML)](https://yousofalali.github.io/steadywrk-fusion/public-index/)
+- [public-index.json](https://yousofalali.github.io/steadywrk-fusion/public-index.json) — products, 16 endpoints, 35 releases, 19 repositories, counts
+- [sitemap.xml](https://yousofalali.github.io/steadywrk-fusion/sitemap.xml)
+- [Showcase source](https://github.com/Yousofalali/steadywrk-fusion)
 
 ## Contact
-- [steadywrk.app](https://steadywrk.app) · [Contact](https://steadywrk.app/contact) · [GitHub](https://github.com/Yousofalali)
+
+- hello@steadywrk.app
+- https://steadywrk.app/contact
+- https://github.com/Yousofalali
