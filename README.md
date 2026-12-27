@@ -9,17 +9,17 @@
 - Main site: https://steadywrk.app
 - QAT 2.6.0: https://github.com/Yousofalali/qat/releases/tag/v2.6.0
 
-## Verified public snapshot — 27 Dec 2026, 05:44 UTC
+## Verified public snapshot — 27 Dec 2026, 06:10 UTC
 
 | Fact | Count |
 |---|---:|
-| Public repositories | 19 |
+| Public repositories | 26 (12 original + 14 forks: 19 curated works + 7 contribution forks for open external awesome-list PRs) |
 | Public releases | 35, across 7 repositories |
 | GitHub Pages sites | 8 |
 | Live endpoints checked | 16 (16/16 returned HTTP 200) |
 | Trackers, cookies, third-party scripts on this site | 0 |
 
-Public-release breakdown: QAT 11, Guarana 14, Proteus 6, GZAL 1, LARPER 67 1, Store Guard 1, Yansooni 1 = 35.
+Public-release breakdown: QAT 11, Guarana 14, Proteus 6, GZAL 1, LARPER 67 1, Store Guard 1, Yansooni 1 = 35. The seven contribution forks are public forks used to open upstream list PRs; they are listed on the public index and are not counted as curated works.
 
 These are public-only counts from the public GitHub API and direct HTTPS checks. The site replaces an earlier machine-readable inventory that has been retired; that inventory is not reproduced here in any form.
 
@@ -28,7 +28,7 @@ These are public-only counts from the public GitHub API and direct HTTPS checks.
 | Path | What it is |
 |---|---|
 | `index.html` | The showcase: positioning, services, live products, open tools, evidence, Made in Jordan, trust and FAQ |
-| `public-index/index.html` | Curated public index: 16 endpoints, 35 releases, 19 repositories, method |
+| `public-index/index.html` | Curated public index: 16 endpoints, 35 releases, 26 repositories (19 curated works + 7 contribution forks), method |
 | `trust/index.html` | "Trust, without the theatre": what exists, what does not exist yet, how to verify, disclosure, licences |
 | `public-index.json` | Public-only machine-readable index (products, endpoints, releases, repositories, counts) |
 | `styles.css` | The design system: cream/forest green, editorial type, responsive layout |
@@ -48,6 +48,7 @@ These are public-only counts from the public GitHub API and direct HTTPS checks.
 - **No online checkout** is live; nothing on the site charges you. Spend Firewall's 93.4% / 93.1% figures are fixture measurements, not customer results.
 - **No signed speech dataset yet** — the Jordanian Arabic pilot is planned for January 2027 and nothing has been recorded. No sponsor or buyer is claimed for the films.
 - **In progress, not shipped:** QAT Claude Code plugin signed-evidence hooks.
+- **QAT's own trust page and verifier are live:** [QAT trust](https://qat.steadywrk.app/trust/) · [QAT verifier](https://qat.steadywrk.app/verify) (both 200 at 06:10 UTC, 27 Dec 2026).
 - Full detail: [trust page](https://yousofalali.github.io/steadywrk-fusion/trust/) · [public index](https://yousofalali.github.io/steadywrk-fusion/public-index/) · [security.txt](https://yousofalali.github.io/steadywrk-fusion/.well-known/security.txt).
 
 ## Content policy

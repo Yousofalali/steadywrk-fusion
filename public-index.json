@@ -1,10 +1,10 @@
 {
   "name": "SteadyWrk Public Index",
-  "description": "Curated public-only index of SteadyWrk's public products, public releases and public repositories. Public counts: 19 public repositories, 35 public releases on 7 repositories, 8 GitHub Pages sites, 16 live endpoints.",
+  "description": "Curated public-only index of SteadyWrk's public products, public releases and public repositories. Public counts: 26 public repositories (12 original + 14 forks; 19 curated works and 7 contribution forks), 35 public releases on 7 repositories, 8 GitHub Pages sites, 16 live endpoints.",
   "url": "https://yousofalali.github.io/steadywrk-fusion/public-index/",
   "canonicalUrl": "https://yousofalali.github.io/steadywrk-fusion/public-index.json",
-  "generatedAt": "2026-12-27T05:44:00Z",
-  "verifiedAt": "2026-12-27T05:44:00Z",
+  "generatedAt": "2026-12-27T06:10:00Z",
+  "verifiedAt": "2026-12-27T06:10:00Z",
   "sources": {
     "repositories": "https://api.github.com/users/Yousofalali/repos?per_page=100&type=owner",
     "releases": "https://api.github.com/repos/Yousofalali/qat/releases?per_page=100 (same endpoint pattern for each repository)",
@@ -12,7 +12,11 @@
     "githubAccount": "https://github.com/Yousofalali"
   },
   "counts": {
-    "publicRepositories": 19,
+    "publicRepositories": 26,
+    "originalRepositories": 12,
+    "forks": 14,
+    "curatedWorks": 19,
+    "contributionForks": 7,
     "publicReleases": 35,
     "repositoriesWithReleases": 7,
     "githubPagesSites": 8,
@@ -90,112 +94,112 @@
       "url": "https://steadywrk.app/",
       "group": "products",
       "httpStatus": 200,
-      "checkedAt": "2026-12-27T05:44:00Z"
+      "checkedAt": "2026-12-27T06:10:00Z"
     },
     {
       "name": "qat.steadywrk.app",
       "url": "https://qat.steadywrk.app/",
       "group": "products",
       "httpStatus": 200,
-      "checkedAt": "2026-12-27T05:44:00Z"
+      "checkedAt": "2026-12-27T06:10:00Z"
     },
     {
       "name": "spend.steadywrk.app",
       "url": "https://spend.steadywrk.app/",
       "group": "products",
       "httpStatus": 200,
-      "checkedAt": "2026-12-27T05:44:00Z"
+      "checkedAt": "2026-12-27T06:10:00Z"
     },
     {
       "name": "studio.steadywrk.app",
       "url": "https://studio.steadywrk.app/",
       "group": "products",
       "httpStatus": 200,
-      "checkedAt": "2026-12-27T05:44:00Z"
+      "checkedAt": "2026-12-27T06:10:00Z"
     },
     {
       "name": "agents.steadywrk.app",
       "url": "https://agents.steadywrk.app/",
       "group": "products",
       "httpStatus": 200,
-      "checkedAt": "2026-12-27T05:44:00Z"
+      "checkedAt": "2026-12-27T06:10:00Z"
     },
     {
       "name": "advisory.steadywrk.app",
       "url": "https://advisory.steadywrk.app/",
       "group": "products",
       "httpStatus": 200,
-      "checkedAt": "2026-12-27T05:44:00Z"
+      "checkedAt": "2026-12-27T06:10:00Z"
     },
     {
       "name": "yousof.steadywrk.app",
       "url": "https://yousof.steadywrk.app/",
       "group": "products",
       "httpStatus": 200,
-      "checkedAt": "2026-12-27T05:44:00Z"
+      "checkedAt": "2026-12-27T06:10:00Z"
     },
     {
       "name": "QAT documentation",
       "url": "https://yousofalali.github.io/qat/",
       "group": "github-pages",
       "httpStatus": 200,
-      "checkedAt": "2026-12-27T05:44:00Z"
+      "checkedAt": "2026-12-27T06:10:00Z"
     },
     {
       "name": "Guarana",
       "url": "https://yousofalali.github.io/guarana/",
       "group": "github-pages",
       "httpStatus": 200,
-      "checkedAt": "2026-12-27T05:44:00Z"
+      "checkedAt": "2026-12-27T06:10:00Z"
     },
     {
       "name": "Proteus",
       "url": "https://yousofalali.github.io/proteus/",
       "group": "github-pages",
       "httpStatus": 200,
-      "checkedAt": "2026-12-27T05:44:00Z"
+      "checkedAt": "2026-12-27T06:10:00Z"
     },
     {
       "name": "Store Guard",
       "url": "https://yousofalali.github.io/store-guard/",
       "group": "github-pages",
       "httpStatus": 200,
-      "checkedAt": "2026-12-27T05:44:00Z"
+      "checkedAt": "2026-12-27T06:10:00Z"
     },
     {
       "name": "Jordan AI-noise",
       "url": "https://yousofalali.github.io/jordan-ai-noise/",
       "group": "github-pages",
       "httpStatus": 200,
-      "checkedAt": "2026-12-27T05:44:00Z"
+      "checkedAt": "2026-12-27T06:10:00Z"
     },
     {
       "name": "Jordan at Night",
       "url": "https://yousofalali.github.io/jordan-at-night/",
       "group": "github-pages",
       "httpStatus": 200,
-      "checkedAt": "2026-12-27T05:44:00Z"
+      "checkedAt": "2026-12-27T06:10:00Z"
     },
     {
       "name": "Yansooni",
       "url": "https://yousofalali.github.io/yansooni-demo/",
       "group": "github-pages",
       "httpStatus": 200,
-      "checkedAt": "2026-12-27T05:44:00Z"
+      "checkedAt": "2026-12-27T06:10:00Z"
     },
     {
       "name": "SteadyWrk showcase",
       "url": "https://yousofalali.github.io/steadywrk-fusion/",
       "group": "github-pages",
       "httpStatus": 200,
-      "checkedAt": "2026-12-27T05:44:00Z"
+      "checkedAt": "2026-12-27T06:10:00Z"
     },
     {
       "name": "LARPER 67 testnet gateway",
       "url": "https://larper67-gateway.v-f91.workers.dev/",
       "group": "testnet",
       "httpStatus": 200,
-      "checkedAt": "2026-12-27T05:44:00Z"
+      "checkedAt": "2026-12-27T06:10:00Z"
     }
   ],
   "releases": [
@@ -534,7 +538,9 @@
       "stars": 8,
       "releases": 14,
       "hasGitHubPages": true,
-      "homepage": "https://yousofalali.github.io/guarana/"
+      "homepage": "https://yousofalali.github.io/guarana/",
+      "curated": true,
+      "contributionFork": false
     },
     {
       "name": "qat",
@@ -547,7 +553,9 @@
       "stars": 1,
       "releases": 11,
       "hasGitHubPages": true,
-      "homepage": "https://qat.steadywrk.app"
+      "homepage": "https://qat.steadywrk.app",
+      "curated": true,
+      "contributionFork": false
     },
     {
       "name": "proteus",
@@ -560,7 +568,9 @@
       "stars": 0,
       "releases": 6,
       "hasGitHubPages": true,
-      "homepage": "https://yousofalali.github.io/proteus/"
+      "homepage": "https://yousofalali.github.io/proteus/",
+      "curated": true,
+      "contributionFork": false
     },
     {
       "name": "gzal-godlike",
@@ -573,7 +583,9 @@
       "stars": 0,
       "releases": 1,
       "hasGitHubPages": false,
-      "homepage": "https://yousofalali.github.io/steadywrk-fusion/"
+      "homepage": "https://yousofalali.github.io/steadywrk-fusion/",
+      "curated": true,
+      "contributionFork": false
     },
     {
       "name": "larper-67",
@@ -586,7 +598,9 @@
       "stars": 0,
       "releases": 1,
       "hasGitHubPages": false,
-      "homepage": "https://larper67-gateway.v-f91.workers.dev/"
+      "homepage": "https://larper67-gateway.v-f91.workers.dev/",
+      "curated": true,
+      "contributionFork": false
     },
     {
       "name": "store-guard",
@@ -599,7 +613,9 @@
       "stars": 0,
       "releases": 1,
       "hasGitHubPages": true,
-      "homepage": "https://yousofalali.github.io/store-guard/"
+      "homepage": "https://yousofalali.github.io/store-guard/",
+      "curated": true,
+      "contributionFork": false
     },
     {
       "name": "yansooni-demo",
@@ -612,7 +628,9 @@
       "stars": 0,
       "releases": 1,
       "hasGitHubPages": true,
-      "homepage": "https://yousofalali.github.io/yansooni-demo/"
+      "homepage": "https://yousofalali.github.io/yansooni-demo/",
+      "curated": true,
+      "contributionFork": false
     },
     {
       "name": "jordan-ai-noise",
@@ -625,7 +643,9 @@
       "stars": 0,
       "releases": 0,
       "hasGitHubPages": true,
-      "homepage": "https://yousofalali.github.io/jordan-ai-noise/"
+      "homepage": "https://yousofalali.github.io/jordan-ai-noise/",
+      "curated": true,
+      "contributionFork": false
     },
     {
       "name": "jordan-at-night",
@@ -638,7 +658,9 @@
       "stars": 0,
       "releases": 0,
       "hasGitHubPages": true,
-      "homepage": "https://yousofalali.github.io/jordan-at-night/"
+      "homepage": "https://yousofalali.github.io/jordan-at-night/",
+      "curated": true,
+      "contributionFork": false
     },
     {
       "name": "scoop-bucket",
@@ -651,7 +673,9 @@
       "stars": 0,
       "releases": 0,
       "hasGitHubPages": false,
-      "homepage": "https://yousofalali.github.io/guarana/"
+      "homepage": "https://yousofalali.github.io/guarana/",
+      "curated": true,
+      "contributionFork": false
     },
     {
       "name": "steadywrk-fusion",
@@ -664,7 +688,9 @@
       "stars": 0,
       "releases": 0,
       "hasGitHubPages": true,
-      "homepage": "https://steadywrk.app"
+      "homepage": "https://steadywrk.app",
+      "curated": true,
+      "contributionFork": false
     },
     {
       "name": "Yousofalali",
@@ -677,7 +703,9 @@
       "stars": 0,
       "releases": 0,
       "hasGitHubPages": false,
-      "homepage": "https://yousof.steadywrk.app/"
+      "homepage": "https://yousof.steadywrk.app/",
+      "curated": true,
+      "contributionFork": false
     },
     {
       "name": "awesome-ai-governance",
@@ -690,7 +718,9 @@
       "stars": 0,
       "releases": 0,
       "hasGitHubPages": false,
-      "homepage": null
+      "homepage": null,
+      "curated": true,
+      "contributionFork": false
     },
     {
       "name": "awesome-ai-security",
@@ -703,7 +733,9 @@
       "stars": 0,
       "releases": 0,
       "hasGitHubPages": false,
-      "homepage": null
+      "homepage": null,
+      "curated": true,
+      "contributionFork": false
     },
     {
       "name": "awesome-ai-security-tools",
@@ -716,7 +748,9 @@
       "stars": 0,
       "releases": 0,
       "hasGitHubPages": false,
-      "homepage": null
+      "homepage": null,
+      "curated": true,
+      "contributionFork": false
     },
     {
       "name": "awesome-mcp-servers",
@@ -729,7 +763,9 @@
       "stars": 0,
       "releases": 0,
       "hasGitHubPages": false,
-      "homepage": "https://glama.ai/mcp/servers"
+      "homepage": "https://glama.ai/mcp/servers",
+      "curated": true,
+      "contributionFork": false
     },
     {
       "name": "Lichii",
@@ -742,7 +778,9 @@
       "stars": 0,
       "releases": 0,
       "hasGitHubPages": false,
-      "homepage": null
+      "homepage": null,
+      "curated": true,
+      "contributionFork": false
     },
     {
       "name": "wichforks",
@@ -755,7 +793,9 @@
       "stars": 0,
       "releases": 0,
       "hasGitHubPages": false,
-      "homepage": null
+      "homepage": null,
+      "curated": true,
+      "contributionFork": false
     },
     {
       "name": "winget-pkgs",
@@ -768,7 +808,114 @@
       "stars": 0,
       "releases": 0,
       "hasGitHubPages": false,
-      "homepage": null
+      "homepage": null,
+      "curated": true,
+      "contributionFork": false
+    },
+    {
+      "name": "awesome-erc8004",
+      "fullName": "Yousofalali/awesome-erc8004",
+      "url": "https://github.com/Yousofalali/awesome-erc8004",
+      "description": "Public contribution fork used to open an upstream list PR on ERC-8004 (Trustless Agents); not maintained as a product here.",
+      "fork": true,
+      "language": null,
+      "license": null,
+      "stars": 0,
+      "releases": 0,
+      "hasGitHubPages": false,
+      "homepage": null,
+      "curated": false,
+      "contributionFork": true
+    },
+    {
+      "name": "awesome-geo",
+      "fullName": "Yousofalali/awesome-geo",
+      "url": "https://github.com/Yousofalali/awesome-geo",
+      "description": "Public contribution fork used to open an upstream list PR on Generative Engine Optimization (GEO); not maintained as a product here.",
+      "fork": true,
+      "language": null,
+      "license": "CC0-1.0",
+      "stars": 0,
+      "releases": 0,
+      "hasGitHubPages": false,
+      "homepage": null,
+      "curated": false,
+      "contributionFork": true
+    },
+    {
+      "name": "awesome-harness-engineering",
+      "fullName": "Yousofalali/awesome-harness-engineering",
+      "url": "https://github.com/Yousofalali/awesome-harness-engineering",
+      "description": "Public contribution fork used to open an upstream list PR on AI agent harness engineering; not maintained as a product here.",
+      "fork": true,
+      "language": null,
+      "license": "NOASSERTION",
+      "stars": 0,
+      "releases": 0,
+      "hasGitHubPages": false,
+      "homepage": "https://agentcraft.dev/",
+      "curated": false,
+      "contributionFork": true
+    },
+    {
+      "name": "awesome-mcp-security",
+      "fullName": "Yousofalali/awesome-mcp-security",
+      "url": "https://github.com/Yousofalali/awesome-mcp-security",
+      "description": "Public contribution fork used to open an upstream list PR on MCP security; not maintained as a product here.",
+      "fork": true,
+      "language": null,
+      "license": "CC0-1.0",
+      "stars": 0,
+      "releases": 0,
+      "hasGitHubPages": false,
+      "homepage": null,
+      "curated": false,
+      "contributionFork": true
+    },
+    {
+      "name": "awesome-salla",
+      "fullName": "Yousofalali/awesome-salla",
+      "url": "https://github.com/Yousofalali/awesome-salla",
+      "description": "Public contribution fork used to open an upstream list PR on Salla development resources; not maintained as a product here.",
+      "fork": true,
+      "language": null,
+      "license": "CC0-1.0",
+      "stars": 0,
+      "releases": 0,
+      "hasGitHubPages": false,
+      "homepage": "https://grovlix.com",
+      "curated": false,
+      "contributionFork": true
+    },
+    {
+      "name": "awesome-x402",
+      "fullName": "Yousofalali/awesome-x402",
+      "url": "https://github.com/Yousofalali/awesome-x402",
+      "description": "Public contribution fork used to open an upstream list PR on x402 payments; not maintained as a product here.",
+      "fork": true,
+      "language": null,
+      "license": "CC0-1.0",
+      "stars": 0,
+      "releases": 0,
+      "hasGitHubPages": false,
+      "homepage": "https://www.x402.org/",
+      "curated": false,
+      "contributionFork": true
+    },
+    {
+      "name": "awesome-zid",
+      "fullName": "Yousofalali/awesome-zid",
+      "url": "https://github.com/Yousofalali/awesome-zid",
+      "description": "Public contribution fork used to open an upstream list PR on Zid development resources; not maintained as a product here.",
+      "fork": true,
+      "language": null,
+      "license": "CC0-1.0",
+      "stars": 0,
+      "releases": 0,
+      "hasGitHubPages": false,
+      "homepage": "https://grovlix.com",
+      "curated": false,
+      "contributionFork": true
     }
   ],
   "policy": {

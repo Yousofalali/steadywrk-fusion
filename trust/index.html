@@ -76,7 +76,7 @@
         <a href="../#tools">Open tools</a>
         <a href="../#proof">Proof</a>
         <a href="./" aria-current="page">Trust</a>
-        <a class="nav-index" href="../public-index/">Public index <span class="nav-count">19</span></a>
+        <a class="nav-index" href="../public-index/">Public index <span class="nav-count">26</span></a>
       </nav>
       <div class="head-actions">
         <a class="head-link" href="https://steadywrk.app" target="_blank" rel="noopener">steadywrk.app <span aria-hidden="true">↗</span></a>
@@ -95,7 +95,7 @@
       <p class="lead">SteadyWrk is a small, founder-led studio in Aqaba &amp; Amman. We are not going to show you a certification badge we have not earned. Here is what we have, what we do not have yet, and how to check us yourself.</p>
       <p class="page-meta">
         <span><i aria-hidden="true"></i> Aqaba &amp; Amman, Jordan</span>
-        <span>Snapshot 27 Dec 2026 · 05:44 UTC</span>
+        <span>Snapshot 27 Dec 2026 · 06:10 UTC</span>
         <span>Owner: Yousof Al-Ali Al-Malkawi, founder</span>
       </p>
     </section>
@@ -110,11 +110,11 @@
             <li><b>Store Guard v0.3.0</b>: 68/68 tests, MIT, 10 categories and 68 checks; demo reports score 15/100 (D) and 100/100 (A).</li>
             <li><b>LARPER 67</b>: 42/42 tests, MIT, prerelease v0.1.0-testnet; Base Sepolia testnet only, no real funds, no keys, no token sale.</li>
             <li><b>GZAL godlike-p0</b>: 50 P0 + 24 hook tests in a public release; no root licence file yet.</li>
-            <li><b>An offline verifier</b>: a Rust verifier, WASM and a browser Lens recompute QAT proofs; the QAT docs verifier page runs locally in the tab.</li>
-            <li><b>Public counts</b>: 19 public repositories, 35 public releases on 7 repositories, 8 GitHub Pages sites and 16 live endpoints, in the <a href="../public-index/">public index</a>.</li>
+            <li><b>An offline verifier</b>: a Rust verifier, WASM and a browser Lens recompute QAT proofs; the <a href="https://qat.steadywrk.app/verify" target="_blank" rel="noopener">QAT verifier page</a> runs locally in the tab.</li>
+            <li><b>Public counts</b>: 26 public repositories (12 original + 14 forks), 35 public releases on 7 repositories, 8 GitHub Pages sites and 16 live endpoints, in the <a href="../public-index/">public index</a>.</li>
             <li><b>No trackers on this site</b>: no analytics, cookies, pixels or third-party scripts; fonts are served from this site.</li>
           </ul>
-          <p class="trust-fine">Counts and dates as of 27 December 2026, 05:44 UTC. Sources are linked in the index or on the release page.</p>
+          <p class="trust-fine">Counts and dates as of 27 December 2026, 06:10 UTC. Sources are linked in the index or on the release page.</p>
         </section>
 
         <section class="trust-card not-have" aria-labelledby="not-have-title">
@@ -139,7 +139,7 @@
           <p>QAT is a gate and a flight recorder for the actions routed through it. It reads each MCP tool call before it runs, refuses what leaves your project, and keeps a signed record. For an Aegis transaction it snapshots the observable workspace, runs the command in a confined trial, records the real file effects as a content-addressed diff, and commits only if the policy and preconditions allow.</p>
           <p>A proof shows that the artifact is intact and signed by the key you pinned; for Aegis, that the recomputed tree roots, effect diff, policy verdict and commit state match. It does <b>not</b> prove that the recorded action happened, the clock, or that the producer is honest. Without pinning a key out of band, a bundle is self-consistent under its embedded key — pin the key for an identity decision.</p>
           <p><b>Limits, in plain terms.</b> QAT 2.6.0 is a research preview, not audited. Aegis observes file contents only — not network calls, process effects, message sends, payments or screens; there is no persistent Aegis ledger, witness or external anchor yet. The gate covers routed MCP tool calls. Documented wrap paths include Claude Code, Cursor, VS Code, Copilot and Gemini CLI.</p>
-          <p><a href="https://github.com/Yousofalali/qat/releases/tag/v2.6.0" target="_blank" rel="noopener">QAT 2.6.0 release ↗</a> · <a href="https://github.com/Yousofalali/qat" target="_blank" rel="noopener">README and full limits ↗</a> · <a href="https://yousofalali.github.io/qat/verify.html" target="_blank" rel="noopener">Browser verifier ↗</a></p>
+          <p><a href="https://github.com/Yousofalali/qat/releases/tag/v2.6.0" target="_blank" rel="noopener">QAT 2.6.0 release ↗</a> · <a href="https://github.com/Yousofalali/qat" target="_blank" rel="noopener">README and full limits ↗</a> · <a href="https://qat.steadywrk.app/verify" target="_blank" rel="noopener">Browser verifier ↗</a> · <a href="https://qat.steadywrk.app/trust/" target="_blank" rel="noopener">QAT trust page ↗</a></p>
         </div>
       </section>
 
@@ -148,10 +148,10 @@
         <div class="trust-body">
           <ol>
             <li><b>Verify the release.</b> Download an asset and compare its SHA-256 with <code>CHECKSUMS.txt</code> or <code>SHA256SUMS.txt</code> from the same release. On Windows PowerShell: <code>Get-FileHash .\&lt;asset&gt; -Algorithm SHA256</code>. On macOS or Linux: <code>shasum -a 256 &lt;asset&gt;</code>. Our own check on 27 Dec 2026 matched all 9 listed artifacts, and the two checksum files agree.</li>
-            <li><b>Drop a proof into the verifier.</b> The <a href="https://yousofalali.github.io/qat/verify.html" target="_blank" rel="noopener">browser verifier</a> recomputes records, digests, signatures and parent links in your tab. The Rust verifier and WASM path do the same offline. The QAT docs page states that local files stay local; we do not run a server-side verifier.</li>
-            <li><b>Read the limits before the claims.</b> The QAT README lists what is not proven; this page lists what we have not earned. The <a href="https://qat.steadywrk.app/nextgen.html" target="_blank" rel="noopener">2027 evidence memo</a> is a public working paper, not peer reviewed and not an independent audit.</li>
+            <li><b>Drop a proof into the verifier.</b> The <a href="https://qat.steadywrk.app/verify" target="_blank" rel="noopener">browser verifier</a> recomputes records, digests, signatures and parent links in your tab. The Rust verifier and WASM path do the same offline. The QAT verifier page states that local files stay local; we do not run a server-side verifier.</li>
+            <li><b>Read the limits before the claims.</b> The QAT README and <a href="https://qat.steadywrk.app/trust/" target="_blank" rel="noopener">QAT&rsquo;s own trust page</a> list what is not proven; this page lists what we have not earned. The <a href="https://qat.steadywrk.app/nextgen.html" target="_blank" rel="noopener">2027 evidence memo</a> is a public working paper, not peer reviewed and not an independent audit.</li>
             <li><b>Run the demos.</b> Spend Firewall&rsquo;s simulator reproduces the 93.4% fixture and blocks a dangerous call with a chained receipt. Studio&rsquo;s fourth set returns HTTP 402. The founder page catches a one-byte tamper. All are fixture or demo runs, not customer results.</li>
-            <li><b>Check the counts.</b> Compare the <a href="../public-index/">public index</a> with GitHub: 19 public repositories and 35 releases on 7 repositories at 05:44 UTC on 27 Dec 2026. The machine-readable version is <a href="../public-index.json">public-index.json</a>.</li>
+            <li><b>Check the counts.</b> Compare the <a href="../public-index/">public index</a> with GitHub: 26 public repositories (12 original + 14 forks) and 35 releases on 7 repositories at 06:10 UTC on 27 Dec 2026. The machine-readable version is <a href="../public-index.json">public-index.json</a>.</li>
             <li><b>Ask us.</b> Write to <a href="mailto:hello@steadywrk.app">hello@steadywrk.app</a>. If a claim does not survive your check, tell us and we will correct it with a date.</li>
           </ol>
         </div>
@@ -220,7 +220,7 @@
       </div>
 
       <div class="trust-end">
-        <span>Last reviewed 27 Dec 2026 · 05:44 UTC · Next review when a fact changes</span>
+        <span>Last reviewed 27 Dec 2026 · 06:10 UTC · Next review when a fact changes</span>
         <span>SteadyWrk · Aqaba &amp; Amman, Jordan · No trackers. No badge we haven&rsquo;t earned.</span>
       </div>
     </div>
@@ -265,7 +265,7 @@
     </div>
     <div class="foot-base">
       <span>© 2026 SteadyWrk · Aqaba &amp; Amman, Jordan</span>
-      <span>Trust page last reviewed 27 Dec 2026 · 05:44 UTC · No trackers.</span>
+      <span>Trust page last reviewed 27 Dec 2026 · 06:10 UTC · No trackers.</span>
     </div>
   </footer>
 

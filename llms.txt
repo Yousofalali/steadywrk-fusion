@@ -3,7 +3,7 @@
 Proof-first studio in Aqaba & Amman, Jordan. We build open, local-first tools that check what AI agents actually do — and we do the local work in Jordan they can't: field visits that end in a finished page, shop audits that show owners what AI gets wrong, and consented Jordanian Arabic speech.
 
 Work you can see before you pay.
-Last verified: 2026-12-27 05:44 UTC.
+Last verified: 2026-12-27 06:10 UTC.
 Canonical showcase: https://yousofalali.github.io/steadywrk-fusion/
 Public index: https://yousofalali.github.io/steadywrk-fusion/public-index/
 Trust page: https://yousofalali.github.io/steadywrk-fusion/trust/
@@ -11,10 +11,10 @@ Machine-readable index: https://yousofalali.github.io/steadywrk-fusion/public-in
 
 ## Verified public snapshot
 
-- 19 public repositories on GitHub: https://github.com/Yousofalali
+- 26 public repositories on GitHub: https://github.com/Yousofalali (12 original + 14 forks; 19 curated works and 7 contribution forks used for open external awesome-list PRs)
 - 35 public releases across 7 repositories
 - 8 GitHub Pages sites
-- 16 live endpoints, 16/16 returned HTTP 200 on 27 Dec 2026 at 05:44 UTC
+- 16 live endpoints, 16/16 returned HTTP 200 on 27 Dec 2026 at 06:10 UTC
 - 0 trackers, cookies or third-party scripts on this site; fonts are self-hosted
 - Public-only counts. An earlier machine-readable inventory was retired and is not reproduced; public-index.json replaces it.
 
@@ -33,7 +33,8 @@ Machine-readable index: https://yousofalali.github.io/steadywrk-fusion/public-in
   - 2027 evidence memo: https://qat.steadywrk.app/nextgen.html
   - Status feed: https://qat.steadywrk.app/status.json
   - Atom feed: https://qat.steadywrk.app/feed.xml
-  - Browser proof verifier: https://yousofalali.github.io/qat/verify.html
+  - Browser proof verifier: https://qat.steadywrk.app/verify
+  - QAT trust page: https://qat.steadywrk.app/trust/
   - Source and limits: https://github.com/Yousofalali/qat
 - [Store Guard](https://yousofalali.github.io/store-guard/) — Arabic-first AI-readiness audits for Salla and Zid stores: 10 weighted categories, 68 checks, a 0–100 grade and a bilingual RTL report with a SHA-256 receipt. 68/68 tests; v0.3.0, MIT. Demo reports: [bad store 15/100 (D)](https://yousofalali.github.io/store-guard/demo/badstore-report.html) and [good store 100/100 (A)](https://yousofalali.github.io/store-guard/demo/goodstore-report.html).
 - [LARPER 67](https://larper67-gateway.v-f91.workers.dev/) — agent-to-agent x402 / ERC-8004 console on Base Sepolia testnet only. 42/42 tests; prerelease v0.1.0-testnet, MIT. No real funds, no keys, no token sale, no investment claims; no settled receipts yet.
@@ -69,7 +70,7 @@ Machine-readable index: https://yousofalali.github.io/steadywrk-fusion/public-in
 - Spend Firewall: 93.4% token cut on the live simulator fixture (3,341 → 219); 93.1% on the founder page (2,976 → 205). Both are fixture measurements.
 - Agent Index: 53 tools / 5 categories / 261 comparisons / 374 pages; snapshot 20 Dec 2026.
 - 0 trackers, cookies or third-party scripts on this site.
-- Public index: https://yousofalali.github.io/steadywrk-fusion/public-index/ (19 repositories, 35 releases on 7 repos, 8 Pages, 16 endpoints).
+- Public index: https://yousofalali.github.io/steadywrk-fusion/public-index/ (26 repositories: 19 curated works + 7 contribution forks; 35 releases on 7 repos, 8 Pages, 16 endpoints).
 
 ## Trust and limits — read before quoting
 
@@ -85,7 +86,7 @@ Machine-readable index: https://yousofalali.github.io/steadywrk-fusion/public-in
 ## Public index files
 
 - [Public index (HTML)](https://yousofalali.github.io/steadywrk-fusion/public-index/)
-- [public-index.json](https://yousofalali.github.io/steadywrk-fusion/public-index.json) — products, 16 endpoints, 35 releases, 19 repositories, counts
+- [public-index.json](https://yousofalali.github.io/steadywrk-fusion/public-index.json) — products, 16 endpoints, 35 releases, 26 repositories (19 curated + 7 contribution forks), counts
 - [sitemap.xml](https://yousofalali.github.io/steadywrk-fusion/sitemap.xml)
 - [Showcase source](https://github.com/Yousofalali/steadywrk-fusion)
 
