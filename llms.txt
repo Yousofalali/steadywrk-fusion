@@ -1,0 +1,29 @@
+# SteadyWrk — public work, tools and assets
+
+SteadyWrk is a field-work and software studio in Aqaba and Amman, Jordan.
+Work you can see before you pay: field visits (40 JOD), shop-page checks (free diagnosis, 40 JOD repair) and consented Jordanian Arabic speech (5 JOD per person-hour).
+
+## Services
+- [Field visit with proof](https://steadywrk.app/visit): 40 JOD per visit; finished page before payment.
+- [Shop Guard — hidden links](https://steadywrk.app/sweep): free diagnosis, 40 JOD repair.
+- [Contact / Jordanian Arabic speech pilot](https://steadywrk.app/contact).
+
+## Live products
+- [Spend Firewall](https://spend.steadywrk.app) — OpenAI/Anthropic-compatible proxy with tool-output compression and a policy kill-switch. $29/mo Pro, $99/mo Team.
+- [Studio by SteadyWrk](https://studio.steadywrk.app) — product photo in, studio shots out (demo mode).
+- [Agent Index](https://agents.steadywrk.app) — index of AI agents, local inference and agent security: 53 tools, 374 pages.
+- [SteadyWrk Advisory](https://advisory.steadywrk.app) — $2,500 executive AI-agent risk briefing; $25k / $65k / $150k implementation sprints.
+- [QAT Shield](https://qat.steadywrk.app) — QAT product page: send a tool call, read the verdict, verify the receipt.
+- [Yousof Almalkawi](https://yousof.steadywrk.app) — founder page.
+
+## Open tools and public assets
+- [QAT — Agent Flight Recorder](https://github.com/Yousofalali/qat/releases/tag/v2.6.0): v2.6.0, 11 assets, 9/9 SHA-256 matched. Signed scope, tamper-evident ledger, offline `.qat-proof` verification.
+- [Store Guard](https://yousofalali.github.io/store-guard/): Arabic-first AI-readiness audit engine for Salla/Zid stores; MIT v0.3.0; 68/68 tests.
+- [LARPER 67](https://larper67-gateway.v-f91.workers.dev/): x402 / ERC-8004 console on Base Sepolia testnet only; MIT prerelease v0.1.0-testnet; no real funds, no keys.
+- [GZAL — GODLIKE](https://github.com/Yousofalali/gzal-godlike/releases/tag/godlike-p0): parallel worktree dispatch, typed loop output, hooks; release godlike-p0.
+- [Jordan AI-noise showcase](https://yousofalali.github.io/jordan-ai-noise/): 1,222 pages, 17,647 answers / 22 countries, 13,831 transcripts, 13,652 scored; 23.3% Jordan noise; bilingual buyer brief.
+- [Jordan at Night](https://yousofalali.github.io/jordan-at-night/): 78 playable film previews, 34.6 s trailer, sponsor one-pager.
+- [Yansooni demo](https://yousofalali.github.io/yansooni-demo/): Windows x64 playable demo v0.1.0-demo.
+
+## Contact
+- [steadywrk.app](https://steadywrk.app) · [Contact](https://steadywrk.app/contact) · [GitHub](https://github.com/Yousofalali)

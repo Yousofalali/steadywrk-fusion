@@ -1,0 +1,5 @@
+# SteadyWrk — estate overview
+User-agent: *
+Allow: /
+
+Sitemap: https://yousofalali.github.io/steadywrk-fusion/sitemap.xml
