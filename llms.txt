@@ -20,8 +20,8 @@ Machine-readable index: https://yousofalali.github.io/steadywrk-fusion/public-in
 
 ## Services (Aqaba & Amman, Jordan)
 
-- [Field visit with proof](https://steadywrk.app/visit) — 40 JOD per visit, paid before we go. Someone from the team visits a shop, flat or plot, takes photos and measurements, and puts the notes on your phone the same day. In Aqaba; for another town we tell you who goes before you pay.
-- [Shop Guard hidden-link check](https://steadywrk.app/sweep) — free diagnosis; optional 40 JOD repair if you choose it. We show the owner exactly where hidden links sit: line number, word to search, how to see it. We never tell an owner "you were hacked".
+- [Field visit with proof](https://steadywrk.app/visit) — paid before we go; the price is on that page. Someone from the team visits a shop, flat or plot, takes photos and measurements, and puts the notes on your phone the same day. In Aqaba; for another town we tell you who goes before you pay.
+- [Shop Guard hidden-link check](https://steadywrk.app/sweep) — free diagnosis; cleaning only if you choose it, priced on that page. We show the owner exactly where hidden links sit: line number, word to search, how to see it. We never tell an owner "you were hacked".
 - [Jordanian Arabic speech pilot](https://steadywrk.app/contact) — planned for January 2027. 5 JOD per person-hour, paid the same day; cap of 50 JOD per person for the first sample; first target is a signed five-hour sample with ten people. Nothing has been recorded yet.
 - [Software from Aqaba](https://steadywrk.app/contact) — you see the working thing before you pay.
 - Contact: hello@steadywrk.app · https://steadywrk.app/contact
